@@ -59,16 +59,18 @@ def read_contributions():
         raise RuntimeError("GitHub returned no contribution calendar cells")
 
     result = {}
+    summary = re.search(r"([\d,]+)\s+contributions?\s+in the last year", html, re.IGNORECASE)
+    total = int(summary.group(1).replace(",", "")) if summary else None
     pattern = re.compile(r"^\s*(No|[\d,]+)\s+contributions?\b", re.IGNORECASE)
     for cell in parser.cells:
         label = next((parser.tips.get(key, "") for key in cell["keys"] if parser.tips.get(key)), "")
         match = pattern.match(label)
-        count = 0 if not match or match.group(1).lower() == "no" else int(match.group(1).replace(",", ""))
+        count = (0 if match.group(1).lower() == "no" else int(match.group(1).replace(",", ""))) if match else (None if cell["level"] else 0)
         result[date.fromisoformat(cell["date"])] = (count, cell["level"])
-    return result
+    return result, total if total is not None else sum(count or 0 for count, _ in result.values())
 
 
-def build_svg(calendar):
+def build_svg(calendar, total):
     end = max(calendar)
     start = end - timedelta(days=364)
     grid_start = start - timedelta(days=(start.weekday() + 1) % 7)
@@ -76,7 +78,6 @@ def build_svg(calendar):
     columns = (grid_end - grid_start).days // 7 + 1
     width = 66 + columns * 15 + 22
     height = 190
-    total = sum(count for day, (count, _) in calendar.items() if start <= day <= end)
     days = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
     months = []
     month_seen = set()
@@ -91,7 +92,8 @@ def build_svg(calendar):
         count, level = calendar.get(current, (0, 0))
         if current < start or current > end:
             level = 0
-        title = escape(f"{count} contribution{'s' if count != 1 else ''} on {current:%b %d, %Y}")
+        title_text = f"Activity level {level} on {current:%b %d, %Y}" if count is None else f"{count} contribution{'s' if count != 1 else ''} on {current:%b %d, %Y}"
+        title = escape(title_text)
         delay = min(column * 0.012, 0.72)
         tiles.append(
             f'<rect x="{66 + column * 15}" y="{48 + row * 15}" width="11" height="11" rx="3" '
@@ -132,6 +134,6 @@ def build_svg(calendar):
 
 
 if __name__ == "__main__":
-    data = read_contributions()
-    OUTPUT.write_text(build_svg(data), encoding="utf-8")
-    print(f"Wrote {OUTPUT} with {sum(v[0] for v in data.values())} contributions.")
+    data, total = read_contributions()
+    OUTPUT.write_text(build_svg(data, total), encoding="utf-8")
+    print(f"Wrote {OUTPUT} with {total} contributions.")
