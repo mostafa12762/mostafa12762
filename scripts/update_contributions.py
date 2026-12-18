@@ -59,7 +59,7 @@ def read_contributions():
         raise RuntimeError("GitHub returned no contribution calendar cells")
 
     result = {}
-    pattern = re.compile(r"^\s*(No|[\d,]+)\s+contribution", re.IGNORECASE)
+    pattern = re.compile(r"^\s*(No|[\d,]+)\s+contributions?\\b", re.IGNORECASE)
     for cell in parser.cells:
         label = next((parser.tips.get(key, "") for key in cell["keys"] if parser.tips.get(key)), "")
         match = pattern.match(label)
