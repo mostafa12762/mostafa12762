@@ -19,13 +19,6 @@
 
 ---
 
-<div align="center">
-  <h3><code>mostafa12762@github ~ $ ./contributions.sh</code></h3>
-  <img src="https://raw.githubusercontent.com/mostafa12762/mostafa12762/main/contrib-heatmap.svg" width="100%" alt="Contribution heatmap, last 12 months">
-</div>
-
-<br>
-
 ### About
 
 I’m focused on security operations and web application penetration testing. I value evidence-led analysis, clear reporting, and responsible testing.
