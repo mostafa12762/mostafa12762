@@ -18,7 +18,7 @@ PITCH = CELL + GAP
 
 
 def parse_count(text):
-    match = re.match(r"^\\s*(No|[\\d,]+)\\s+contribution", text or "")
+    match = re.match(r"^\s*(No|[\d,]+)\s+contribution", text or "")
     if not match:
         return None
     return 0 if match.group(1) == "No" else int(match.group(1).replace(",", ""))
