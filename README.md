@@ -44,6 +44,14 @@ mostafa12762@github:~$ echo $FOCUS
 Threat analysis | Authorized web testing
 ```
 
+### Contributions
+
+<div align="center">
+  <a href="https://github.com/mostafa12762">
+    <img src="https://raw.githubusercontent.com/mostafa12762/mostafa12762/main/contrib-heatmap.svg" alt="Animated GitHub contributions heatmap" width="100%">
+  </a>
+</div>
+
 ### Featured security project
 
 #### [MediTrack Security Lab](https://github.com/mostafa12762/meditrack-lab)
