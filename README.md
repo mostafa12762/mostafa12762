@@ -30,6 +30,20 @@ I’m focused on security operations and web application penetration testing. I 
   <img src="https://img.shields.io/badge/FortiSIEM-Security_Operations-132238?style=for-the-badge&labelColor=0B1624&color=8B7CFF" alt="FortiSIEM">
 </div>
 
+### Terminal
+
+```console
+mostafa12762@github:~$ whoami
+SOC Analyst | Web Application Penetration Tester
+
+mostafa12762@github:~$ cat certifications.txt
+eJPT
+FortiSIEM
+
+mostafa12762@github:~$ echo $FOCUS
+Threat analysis | Authorized web testing
+```
+
 ### Featured security project
 
 #### [MediTrack Security Lab](https://github.com/mostafa12762/meditrack-lab)
