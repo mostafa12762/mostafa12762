@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mostafa12762/mostafa12762/main/assets/security-banner.svg" alt="Security operations and application security banner" width="100%">
+  <img src="https://raw.githubusercontent.com/mostafa12762/mostafa12762/main/assets/profile-terminal.svg" alt="Security operations and application security banner" width="100%">
 </div>
 
 <br>
@@ -12,7 +12,7 @@
 <br>
 
 <div align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=600&amp;size=19&amp;pause=850&amp;color=26D9C1&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=32&amp;lines=SOC+Analyst;Web+Application+Penetration+Tester" alt="Typing animation: SOC Analyst, Web Application Penetration Tester"></a>
+  <strong>Investigating threats. Testing applications. Improving security.</strong>
   <br>
   Focused on practical security work, thoughtful analysis, and clear communication.
 </div>
