@@ -19,6 +19,13 @@
 
 ---
 
+### Certifications & security platforms
+
+<div align="center">
+  <img src="https://img.shields.io/badge/eJPT-Certified-132238?style=for-the-badge&labelColor=0B1624&color=27D8C1" alt="eJPT">
+  <img src="https://img.shields.io/badge/FortiSIEM-Security_Operations-132238?style=for-the-badge&labelColor=0B1624&color=8B7CFF" alt="FortiSIEM">
+</div>
+
 ### What I focus on
 
 <table>
