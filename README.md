@@ -19,6 +19,10 @@
 
 ---
 
+### About
+
+I’m focused on security operations and web application penetration testing. I value evidence-led analysis, clear reporting, and responsible testing.
+
 ### Certifications & security platforms
 
 <div align="center">
@@ -26,36 +30,22 @@
   <img src="https://img.shields.io/badge/FortiSIEM-Security_Operations-132238?style=for-the-badge&labelColor=0B1624&color=8B7CFF" alt="FortiSIEM">
 </div>
 
-### What I focus on
+### Featured security project
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ Security operations</h3>
-      <p>Alert triage, event investigation, and threat analysis to help identify and understand suspicious activity.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⌘ Web application security</h3>
-      <p>Authorized penetration testing and vulnerability assessment, with attention to clear findings and practical remediation.</p>
-    </td>
-  </tr>
-</table>
+#### [MediTrack Security Lab](https://github.com/mostafa12762/meditrack-lab)
 
-### Areas of interest
+A fictional clinic portal presented in two builds: an intentionally vulnerable version for authorized local testing and a hardened version with security fixes. The project includes documented security issues and remediation work.
 
-<p>
-  <code>Security monitoring</code>
-  <code>Threat detection</code>
-  <code>Incident investigation</code>
-  <code>Web security</code>
-  <code>Vulnerability assessment</code>
-  <code>Security research</code>
-</p>
+**Focus:** Web application security · Vulnerability assessment · Secure remediation
+
+### Areas of focus
+
+| Security operations | Web application security |
+| --- | --- |
+| Alert triage and event investigation | Authorized penetration testing |
+| Security monitoring and threat analysis | Vulnerability assessment |
+| Incident investigation | Clear findings and practical remediation |
 
 ### How I work
 
-I value evidence-led analysis, concise reporting, and responsible testing. My goal is to turn security observations into useful next steps for stronger defenses.
-
-<div align="center">
-  <sub>All security testing is performed with explicit authorization.</sub>
-</div>
+I turn security observations into useful next steps for stronger defenses. All security testing is performed with explicit authorization.
