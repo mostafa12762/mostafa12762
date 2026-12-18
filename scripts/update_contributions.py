@@ -108,7 +108,7 @@ def build_svg(calendar, total):
         row = (current.weekday() + 1) % 7
         month_key = (current.year, current.month)
         previous_day = current - timedelta(days=1)
-        if current.day == 1 and month_key not in month_seen:
+        if (day_offset == 0 or current.day == 1) and month_key not in month_seen:
             months.append(f'<text x="{left + column * step}" y="44" class="month">{current.strftime("%b")}</text>')
             month_seen.add(month_key)
         count, level = calendar.get(current, (0, 0))
